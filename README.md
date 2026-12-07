@@ -2,8 +2,10 @@
 
 A clean, deduplicated, 500-row sample CSV of active U.S. commercial trucking companies and motor carriers extracted from the official **U.S. Department of Transportation (DOT) FMCSA Active Motor Carrier Census (`kjg3-diqy`)**, covering all 50 U.S. states plus Washington, D.C.
 
-- **Live Web Directory & Full Dataset Downloads:** https://fleets.b2binsights.io
+- **Live Web Directory & Interactive Pack Finder:** https://fleets.b2binsights.io
+- **2026 US Active Trucking Fleets Census Report:** https://fleets.b2binsights.io/reports/us-trucking-fleets-census-2026
 - **Free USDOT Number Lookup Tool & JSON API:** https://fleets.b2binsights.io/usdot-lookup
+- **How to Download FMCSA SAFER Database to CSV (Guide):** https://fleets.b2binsights.io/fmcsa-safer-csv-export
 - **Download Latest Unmasked 500-Row Sample CSV:** https://fleets.b2binsights.io/sample/download
 
 ---
@@ -93,9 +95,12 @@ Download clean, instant one-time CSV packs without recurring contracts or sales 
 - **$79** — Complete Single State Active Fleets CSV
 - **$199** — Full Nationwide Master Dataset (165,441 active carriers)
 
-Explore pricing & live comparisons:
+Explore pricing, industry playbooks & live comparisons:
 - **Browse All 51 States:** https://fleets.b2binsights.io/states
-- **Compare Pricing vs Recurring Subscriptions:** https://fleets.b2binsights.io/fleetseek-alternative
+- **Truck Insurance Leads CSV:** https://fleets.b2binsights.io/use-cases/truck-insurance-leads
+- **Freight Factoring Leads CSV:** https://fleets.b2binsights.io/use-cases/freight-factoring-leads
+- **5+ Truck Commercial Fleets & ELD Leads:** https://fleets.b2binsights.io/use-cases/eld-fleet-software-leads
+- **Compare Pricing vs Subscriptions:** https://fleets.b2binsights.io/fleetseek-alternative
 - **Data Cleaning Methodology:** https://fleets.b2binsights.io/data-quality
 
 ## License
